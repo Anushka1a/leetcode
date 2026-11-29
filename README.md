@@ -616,6 +616,7 @@ My LeetCode solutions
 | [1254-number-of-closed-islands](https://github.com/Anushka1a/leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Anushka1a/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Anushka1a/leetcode/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/Anushka1a/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Anushka1a/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Fermat's Little Theorem
 |  |
@@ -625,6 +626,7 @@ My LeetCode solutions
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/Anushka1a/leetcode/tree/master/0207-course-schedule) |
+| [2076-process-restricted-friend-requests](https://github.com/Anushka1a/leetcode/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Anushka1a/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
 |  |
