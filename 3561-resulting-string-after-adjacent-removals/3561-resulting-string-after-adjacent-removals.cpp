@@ -2,20 +2,19 @@
 class Solution {
 public:
     string resultingString(string s) {
-        int j = 0;
+        string st = "";
 
-        for (int i = 0; i < s.size(); i++) {
-            if (j > 0 &&
-                (abs(s[j - 1] - s[i]) == 1 ||
-                 abs(s[j - 1] - s[i]) == 25)) {
-                j--;
+        for (char c : s) {
+            if (!st.empty() &&
+                (abs(st.back() - c) == 1 ||
+                 abs(st.back() - c) == 25)) {
+                st.pop_back();
             }
             else {
-                s[j++] = s[i];
+                st.push_back(c);
             }
         }
 
-        s.resize(j);
-        return s;
+        return st;
     }
 };
