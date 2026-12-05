@@ -2,21 +2,22 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string ans = "";
+        int j = 0;
 
-        for (char c : s) {
+        for (int i = 0; i < s.size(); i++) {
 
-            if (!ans.empty() &&
-                (abs(ans.back() - c) == 1 ||
-                 abs(ans.back() - c) == 25)) {
+            if (j > 0 &&
+                (abs(s[j - 1] - s[i]) == 1 ||
+                 abs(s[j - 1] - s[i]) == 25)) {
 
-                ans.pop_back();
+                j--;
             }
             else {
-                ans.push_back(c);
+                s[j++] = s[i];
             }
         }
 
-        return ans;
+        s.resize(j);
+        return s;
     }
 };
