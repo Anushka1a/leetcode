@@ -2,19 +2,21 @@
 class Solution {
 public:
     string resultingString(string s) {
-        string st = "";
+        string ans;
 
         for (char c : s) {
-            if (!st.empty() &&
-                (abs(st.back() - c) == 1 ||
-                 abs(st.back() - c) == 25)) {
-                st.pop_back();
+            if (!ans.empty()) {
+                int diff = (c - ans.back() + 26) % 26;
+
+                if (diff == 1 || diff == 25) {
+                    ans.pop_back();
+                    continue;
+                }
             }
-            else {
-                st.push_back(c);
-            }
+
+            ans.push_back(c);
         }
 
-        return st;
+        return ans;
     }
 };
