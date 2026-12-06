@@ -94,6 +94,7 @@ My LeetCode solutions
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Anushka1a/leetcode/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1929-concatenation-of-array](https://github.com/Anushka1a/leetcode/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Anushka1a/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Anushka1a/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Anushka1a/leetcode/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Anushka1a/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Anushka1a/leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -363,6 +364,7 @@ My LeetCode solutions
 | [1267-count-servers-that-communicate](https://github.com/Anushka1a/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/Anushka1a/leetcode/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/Anushka1a/leetcode/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Anushka1a/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Anushka1a/leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Anushka1a/leetcode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Anushka1a/leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -635,6 +637,7 @@ My LeetCode solutions
 | ------- |
 | [0207-course-schedule](https://github.com/Anushka1a/leetcode/tree/master/0207-course-schedule) |
 | [2076-process-restricted-friend-requests](https://github.com/Anushka1a/leetcode/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/Anushka1a/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Anushka1a/leetcode/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Topological Sort
 |  |
@@ -694,4 +697,16 @@ My LeetCode solutions
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Anushka1a/leetcode/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Anushka1a/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Anushka1a/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/Anushka1a/leetcode/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
