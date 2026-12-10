@@ -21,35 +21,35 @@ public:
         int start = pairs[0][0];
 
         for (auto &p : pairs) {
-            int u = p[0];
+            int node = p[0];
 
-            if (out[u] - in[u] == 1) {
-                start = u;
+            if (out[node] == in[node] + 1) {
+                start = node;
                 break;
             }
         }
 
         // Hierholzer's Algorithm
+        vector<int> st;
         vector<int> path;
-        stack<int> st;
 
-        st.push(start);
+        st.push_back(start);
 
         while (!st.empty()) {
 
-            int node = st.top();
+            int node = st.back();
 
             if (!adj[node].empty()) {
 
                 int next = adj[node].back();
                 adj[node].pop_back();
 
-                st.push(next);
+                st.push_back(next);
             }
             else {
 
                 path.push_back(node);
-                st.pop();
+                st.pop_back();
             }
         }
 
