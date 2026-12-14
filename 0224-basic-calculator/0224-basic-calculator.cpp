@@ -1,38 +1,42 @@
 
 class Solution {
 public:
-    long long calculate(string s) {
-        stack<int> st;
-        int result = 0;
-        long long number = 0;
+    int calculate(string s) {
+        stack<long long> st;
+
+        long long result = 0;
+        long long num = 0;
         int sign = 1;
 
         for (int i = 0; i < s.size(); i++) {
-            char c = s[i];
 
-            if (isdigit(c)) {
-                number = number * 10 + (c - '0');
+            if (isdigit(s[i])) {
+                num = num * 10 + (s[i] - '0');
             }
-            else if (c == '+') {
-                result += sign * number;
-                number = 0;
+
+            else if (s[i] == '+') {
+                result += sign * num;
+                num = 0;
                 sign = 1;
             }
-            else if (c == '-') {
-                result += sign * number;
-                number = 0;
+
+            else if (s[i] == '-') {
+                result += sign * num;
+                num = 0;
                 sign = -1;
             }
-            else if (c == '(') {
+
+            else if (s[i] == '(') {
                 st.push(result);
                 st.push(sign);
 
                 result = 0;
                 sign = 1;
             }
-            else if (c == ')') {
-                result += sign * number;
-                number = 0;
+
+            else if (s[i] == ')') {
+                result += sign * num;
+                num = 0;
 
                 result *= st.top();
                 st.pop();
@@ -42,7 +46,8 @@ public:
             }
         }
 
-        result += sign * number;
-        return result;
+        result += sign * num;
+
+        return (int)result;
     }
 };
