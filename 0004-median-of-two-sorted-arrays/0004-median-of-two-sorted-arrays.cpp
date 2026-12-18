@@ -1,19 +1,44 @@
 class Solution {
 public:
-     double findMedianSortedArrays(vector<int>&nums1, vector<int>& nums2){
-        int m = nums1.size(),n=nums2.size();
-        int total =m+n;
-        int i =0 , j=0;
-        int prev =0 , curr = 0 ;
-        for(int k =0;k<=total/2;k++){
-            prev = curr;
-            if(i< m && (j>=n|| nums1[i]<=nums2[j]))
-            curr=nums1[i++];
-            else
-               curr = nums2[j++];
+    double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
+
+        if (nums1.size() > nums2.size())
+            return findMedianSortedArrays(nums2, nums1);
+
+        int n = nums1.size();
+        int m = nums2.size();
+
+        int low = 0, high = n;
+
+        while (low <= high) {
+
+            int cut1 = (low + high) / 2;
+            int cut2 = (n + m + 1) / 2 - cut1;
+
+            int left1 = (cut1 == 0) ? INT_MIN : nums1[cut1 - 1];
+            int left2 = (cut2 == 0) ? INT_MIN : nums2[cut2 - 1];
+
+            int right1 = (cut1 == n) ? INT_MAX : nums1[cut1];
+            int right2 = (cut2 == m) ? INT_MAX : nums2[cut2];
+
+            if (left1 <= right2 && left2 <= right1) {
+
+                if ((n + m) % 2 == 0) {
+                    return (max(left1, left2) + (double)min(right1, right2)) / 2;
+                }
+                else {
+                    return max(left1, left2);
+                }
+            }
+
+            else if (left1 > right2) {
+                high = cut1 - 1;
+            }
+            else {
+                low = cut1 + 1;
+            }
         }
-        if(total %2 == 1)
-          return curr;
-        return((double)prev+curr)/2.0;
-     }
+
+        return 0.0;
+    }
 };
