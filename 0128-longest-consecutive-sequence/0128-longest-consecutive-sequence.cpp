@@ -2,24 +2,27 @@ class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
 
-        unordered_set<int> st(nums.begin(), nums.end());
-
+        unordered_map<int, int> mp;
         int ans = 0;
 
-        for(int num : st) {
+        for (int num : nums) {
 
-            // Check if num is starting point
-            if(st.find(num - 1) == st.end()) {
+            if (mp[num] == 0) {
 
-                int curr = num;
-                int count = 1;
+                int left = mp[num - 1];
+                int right = mp[num + 1];
 
-                while(st.find(curr + 1) != st.end()) {
-                    curr++;
-                    count++;
-                }
+                int len = left + right + 1;
 
-                ans = max(ans, count);
+                mp[num] = len;
+
+                // Update left boundary
+                mp[num - left] = len;
+
+                // Update right boundary
+                mp[num + right] = len;
+
+                ans = max(ans, len);
             }
         }
 
